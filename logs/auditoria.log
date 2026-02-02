@@ -1,0 +1,58 @@
+
+============================================================
+INICIO DE SESIÓN - SistemaVentas
+Fecha: 2026-02-02 04:45:54
+============================================================
+
+------------------------------------------------------------
+FIN DE SESIÓN - SistemaVentas
+Fecha cierre: 2026-02-02 04:45:54
+Eventos registrados: 0
+------------------------------------------------------------
+
+
+============================================================
+INICIO DE SESIÓN - SistemaVentas
+Fecha: 2026-02-02 04:46:29
+============================================================
+[2026-02-02 04:46:29] [INFO    ] ServicioAuditoria - Servicio de auditoría iniciado para SistemaVentas
+[2026-02-02 04:46:29] [INFO    ] ServicioAuditoria - Fecha/Hora: 2026-02-02 04:46:29
+[2026-02-02 04:46:29] [INFO    ] Usuario - ACCIÓN: admin - Inicio de sesión
+[2026-02-02 04:46:29] [INFO    ] Usuario - ACCIÓN: admin - Consulta de inventario
+[2026-02-02 04:46:29] [INFO    ] Conexion - CONEXIÓN: 192.168.1.50 - CONECTADO
+[2026-02-02 04:46:29] [WARNING ] Sistema - Sesión por expirar en 5 minutos
+[2026-02-02 04:46:29] [INFO    ] Usuario - ACCIÓN: admin - Generación de reporte
+[2026-02-02 04:46:29] [ERROR   ] Sistema - ERROR en ModuloPagos: Timeout en pasarela de pago
+[2026-02-02 04:46:29] [INFO    ] Usuario - ACCIÓN: admin - Cierre de sesión
+[2026-02-02 04:46:29] [INFO    ] ServicioAuditoria - Cierre manual del servicio solicitado
+[2026-02-02 04:46:29] [INFO    ] ServicioAuditoria - Servicio de auditoría finalizado
+
+------------------------------------------------------------
+FIN DE SESIÓN - SistemaVentas
+Fecha cierre: 2026-02-02 04:46:29
+Eventos registrados: 11
+------------------------------------------------------------
+
+
+============================================================
+INICIO DE SESIÓN - SistemaVentas
+Fecha: 2026-02-02 04:49:37
+============================================================
+[2026-02-02 04:49:37] [INFO    ] ServicioAuditoria - Servicio de auditoría iniciado para SistemaVentas
+[2026-02-02 04:49:37] [INFO    ] ServicioAuditoria - Fecha/Hora: 2026-02-02 04:49:37
+[2026-02-02 04:49:37] [INFO    ] Usuario - ACCIÓN: admin - Inicio de sesión
+[2026-02-02 04:49:37] [INFO    ] Usuario - ACCIÓN: admin - Consulta de inventario
+[2026-02-02 04:49:37] [INFO    ] Conexion - CONEXIÓN: 192.168.1.50 - CONECTADO
+[2026-02-02 04:49:37] [WARNING ] Sistema - Sesión por expirar en 5 minutos
+[2026-02-02 04:49:37] [INFO    ] Usuario - ACCIÓN: admin - Generación de reporte
+[2026-02-02 04:49:37] [ERROR   ] Sistema - ERROR en ModuloPagos: Timeout en pasarela de pago
+[2026-02-02 04:49:37] [INFO    ] Usuario - ACCIÓN: admin - Cierre de sesión
+[2026-02-02 04:49:37] [INFO    ] ServicioAuditoria - Cierre manual del servicio solicitado
+[2026-02-02 04:49:37] [INFO    ] ServicioAuditoria - Servicio de auditoría finalizado
+
+------------------------------------------------------------
+FIN DE SESIÓN - SistemaVentas
+Fecha cierre: 2026-02-02 04:49:37
+Eventos registrados: 11
+------------------------------------------------------------
+
